@@ -1,0 +1,1 @@
+// All tests have been split into separate files and refactored using the Page Object Model.
